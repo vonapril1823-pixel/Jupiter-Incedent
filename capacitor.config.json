@@ -1,0 +1,6 @@
+{
+  "appId": "com.von.jupiterincident",
+  "appName": "Jupiter Incident 2011",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
